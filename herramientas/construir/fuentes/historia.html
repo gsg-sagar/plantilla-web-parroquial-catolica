@@ -1,0 +1,72 @@
+<!--
+pagina: historia
+salida: historia.html
+titulo: Historia de la parroquia
+descripcion: Historia de la {sitio.nombre_corto} de {sitio.localidad} y de su templo.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[his.titulo]]</h1>
+    <p class="lead">[[his.lead]]</p>
+  </div>
+</section>
+<section class="seccion recorrido" id="recorrido" aria-labelledby="rec-t">
+  <div class="wrap">
+    <div class="cab-seccion"><h2 id="rec-t">[[rec.titulo]]</h2></div>
+    <p class="lead" style="max-width:44rem">[[rec.lead]]</p>
+    <div class="rec-visor" id="rec-visor"><p class="vacio">[[common.cargando]]</p></div>
+    <p class="lec-fuente"><a href="contacto.html">[[rec.aporta]]</a></p>
+  </div>
+</section>
+<section class="seccion" style="padding-top:2.5rem">
+  <div class="wrap historia">
+    <aside class="cronologia" aria-label="{{t:his.cronologia}}">
+      <h2>[[his.cronologia]]</h2>
+      <ul>
+        <li><b>1574</b><span data-t="his.c1574">{{t:his.c1574}}</span></li>
+        <li><b>1578</b><span data-t="his.c1578">{{t:his.c1578}}</span></li>
+        <li><b>1654</b><span data-t="his.c1654">{{t:his.c1654}}</span></li>
+        <li><b>1754</b><span data-t="his.c1754">{{t:his.c1754}}</span></li>
+        <li><b>1765–1786</b><span data-t="his.c1765">{{t:his.c1765}}</span></li>
+        <li><b>1772</b><span data-t="his.c1772">{{t:his.c1772}}</span></li>
+        <li><b>1807</b><span data-t="his.c1807">{{t:his.c1807}}</span></li>
+        <li><b>1819–1865</b><span data-t="his.c1819">{{t:his.c1819}}</span></li>
+        <li><b>1845</b><span data-t="his.c1845">{{t:his.c1845}}</span></li>
+        <li><b>1917</b><span data-t="his.c1917">{{t:his.c1917}}</span></li>
+      </ul>
+    </aside>
+    <div class="prosa">
+      <nav class="indice-pagina" aria-label="{{t:his.indice}}">
+        <span class="rotulo">[[his.indice]]</span>
+        <a href="#recorrido" data-t="rec.titulo">{{t:rec.titulo}}</a>
+        <a href="#iglesia" data-t="his.ir.iglesia">{{t:his.ir.iglesia}}</a>
+      </nav>
+      <h2 id="iglesia">[[his.iglesia.h]]</h2>
+      <p class="capital">[[his.iglesia.p1_h]]</p>
+      <figure class="fig">
+        <img src="imagenes/fachada.webp" width="1280" height="1003" loading="lazy" alt="{{t:his.fachada.cap}}">
+        <figcaption data-t="his.fachada.cap">{{t:his.fachada.cap}}</figcaption>
+      </figure>
+      <p>[[his.iglesia.p2_h]]</p>
+
+      <h2>[[his.organo.h]]</h2>
+      <p>[[his.organo.p]]</p>
+      <figure class="fig fig--arco">
+        <img src="imagenes/organo.webp" width="1280" height="960" loading="lazy" alt="{{t:his.organo.cap}}">
+        <figcaption style="text-align:center" data-t="his.organo.cap">{{t:his.organo.cap}}</figcaption>
+      </figure>
+
+      <h2>[[his.nave.h]]</h2>
+      <p>[[his.nave.p]]</p>
+      <figure class="fig">
+        <img src="imagenes/interior.webp" width="1280" height="960" loading="lazy" alt="{{t:his.nave.cap}}">
+        <figcaption data-t="his.nave.cap">{{t:his.nave.cap}}</figcaption>
+      </figure>
+
+      <div class="fuente">
+        <span class="rotulo" style="display:block;margin-bottom:.4rem">[[his.fuente.h]]</span>
+        <p style="margin:0">[[his.fuente_h]]</p>
+      </div>
+    </div>
+  </div>
+</section>

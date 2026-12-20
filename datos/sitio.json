@@ -1,0 +1,30 @@
+{
+ "nombre": "Parroquia de San Ejemplo",
+ "nombre_corto": "Parroquia San Ejemplo",
+ "titular": "San Ejemplo",
+ "lema": "Iglesia parroquial",
+ "localidad": "Villaejemplo",
+ "provincia": "Provincia de Ejemplo",
+ "zona_pastoral": "Arciprestazgo de Ejemplo",
+ "diocesis": "Diócesis de Ejemplo",
+ "obispado": "Obispado de Ejemplo",
+ "dominio": "https://tu-usuario.github.io/plantilla-web-parroquial",
+ "direccion": {
+  "calle": "Plaza Mayor, 1",
+  "cp": "00000",
+  "localidad": "Villaejemplo",
+  "provincia": "Provincia de Ejemplo",
+  "pais": "ES"
+ },
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038
+ },
+ "mapa": "https://www.google.com/maps/search/?api=1&query=Plaza+Mayor+1+Villaejemplo",
+ "descripcion": "Parroquia de San Ejemplo (Villaejemplo). Horarios de misa, avisos, catequesis, oración del día y vida de la comunidad.",
+ "app_nombre": "Parroquia",
+ "idiomas": [
+  "es"
+ ],
+ "email": "parroquia@ejemplo.org"
+}

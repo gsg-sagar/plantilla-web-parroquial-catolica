@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Tema «Vino y oro» de la plantilla web parroquial
+   Se carga después de estilo.css y cambia colores, tipografías y maquetación.
+   Para volver al aspecto base, quita la línea de tema.css en
+   herramientas/construir/fuentes/_base.html y regenera las páginas.
+   «html:root:root» da a estas reglas prioridad sobre las de estilo.css;
+   el modo oscuro de la app (html[data-bn]…) sigue mandando sobre ellas.
+   ========================================================================== */
+
+@font-face{font-family:"Marcellus";src:url("../fonts/marcellus-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url("../fonts/literata-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url("../fonts/literata-latin-wght-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+
+/* ---------- colores y letras ---------- */
+html:root:root{
+  --cal:#FAF6EF; --cal-2:#F0E7D8; --papel:#FFFDF9;
+  --tinta:#241A1B; --tinta-2:#4F4242;
+  --linea:#E6DACA; --piedra:#CDB892;
+  --cupula:#7A1E2C; --cupula-2:#5B1420; --cupula-claro:#F5E6E6;
+  --oro:#7A5B1B; --oro-claro:#E9D9AE;
+  --serif:"Literata",Georgia,serif; --rotulo:"Literata",Georgia,serif; --titulo:"Marcellus",Georgia,serif;
+  --radio:14px; --sombra:0 1px 2px rgba(60,30,20,.06),0 8px 24px rgba(60,30,20,.07);
+}
+html:root:root body{font-size:1.03rem;font-weight:400;line-height:1.7}
+html:root:root h1,html:root:root h2,html:root:root .cabecera .nombre,html:root:root .titular-pagina,html:root:root .portada h1,html:root:root .portada h1 em{font-family:var(--titulo);font-weight:400;letter-spacing:.005em}
+html:root:root h3{font-weight:650}
+html:root:root .rotulo,html:root:root .navbar a,html:root:root .btn,html:root:root .enlace-flecha,html:root:root .sub-h{font-weight:600;letter-spacing:.08em}
+
+/* ---------- barra superior: fina, crema, filete dorado ---------- */
+html:root:root .utilidades{background:var(--cal);color:var(--tinta-2);border-top:4px solid var(--oro);border-bottom:1px solid var(--linea)}
+html:root:root .utilidades .rotulo,html:root:root .idiomas button,html:root:root .letra button{color:var(--tinta-2)}
+html:root:root .idiomas button[aria-pressed="true"]{color:var(--cupula);border-bottom-color:var(--cupula)}
+html:root:root .red{color:var(--cupula);border-color:var(--linea)}
+html:root:root .red:hover,html:root:root .red:focus-visible{background:var(--cupula);color:#fff;border-color:var(--cupula)}
+
+/* ---------- cabecera en una fila: escudo + nombre a la izquierda ---------- */
+html:root:root .cabecera{text-align:left;padding:1.1rem 0}
+html:root:root .cabecera a{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:1rem;align-items:center}
+html:root:root .cabecera .escudo{grid-row:1 / span 2;width:3.2rem;height:auto;margin:0}
+html:root:root .cabecera .nombre{font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.1}
+html:root:root .cabecera .cab-lugar{margin-top:.25rem;color:var(--oro)}
+
+/* ---------- menú: banda granate con letras claras ---------- */
+html:root:root .navbar{background:var(--cupula);border:0;box-shadow:0 2px 0 var(--oro)}
+html:root:root .navbar .wrap{justify-content:flex-start}
+html:root:root .navbar ul{justify-content:flex-start;column-gap:.2rem}
+html:root:root .navbar a{color:#F7ECE6;padding:.95rem .8rem;border-bottom:3px solid transparent;font-size:.76rem}
+html:root:root .navbar a:hover{color:#fff;background:rgba(255,255,255,.08)}
+html:root:root .navbar a[aria-current="page"]{color:#fff;border-bottom-color:var(--oro-claro)}
+html:root:root .nav-boton{color:#fff}
+html:root:root .nav-boton i,html:root:root .nav-boton i::before,html:root:root .nav-boton i::after{background:#fff}
+
+/* ---------- portada: imagen a todo lo ancho con el texto encima ---------- */
+html:root:root .portada{position:relative;padding:0;overflow:hidden;background:var(--tinta);min-height:min(78vh,44rem);display:flex;align-items:flex-end}
+html:root:root .portada-rejilla{display:block;position:static;padding-block:clamp(3rem,8vw,6rem)}
+html:root:root .portada-rejilla > div:first-child{position:relative;z-index:2;max-width:40rem;color:#fff}
+html:root:root .arco-marco{position:absolute;inset:0;border:0;padding:0;border-radius:0;z-index:1}
+html:root:root .arco{height:100%;aspect-ratio:auto;border-radius:0}
+html:root:root .arco-marco::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,20,22,.88) 0%,rgba(36,20,22,.62) 45%,rgba(36,20,22,.15) 100%)}
+html:root:root .portada h1,html:root:root .portada .lead{color:#fff}
+html:root:root .portada h1 em{color:var(--oro-claro)}
+html:root:root .portada .rotulo{color:var(--oro-claro)}
+html:root:root .portada .btn{border-color:#fff;color:#fff;border-radius:999px}
+html:root:root .portada .btn--solido{background:#fff;color:var(--cupula);border-color:#fff}
+html:root:root .portada .btn--solido:hover{background:var(--oro-claro);border-color:var(--oro-claro)}
+
+/* ---------- botones y enlaces ---------- */
+html:root:root .btn{border-radius:999px;padding:.8rem 1.4rem}
+html:root:root .btn--solido{background:var(--cupula);border-color:var(--cupula);color:#fff}
+html:root:root .btn--solido:hover{background:var(--cupula-2);border-color:var(--cupula-2)}
+html:root:root .enlace-flecha{border-bottom-color:var(--oro)}
+
+/* ---------- próximas celebraciones: tarjetas ---------- */
+html:root:root .proximas{background:var(--cal);border:0;padding:2rem 0 1rem;margin-top:-2.5rem;position:relative;z-index:3}
+html:root:root .proximas .wrap{background:var(--papel);border-radius:var(--radio);box-shadow:var(--sombra);padding-block:1rem}
+html:root:root .proximas-tit{padding:1rem 0}
+
+/* ---------- títulos de sección con filete dorado ---------- */
+html:root:root .seccion h2:not(.rotulo)::after,html:root:root .cab-pagina .titular-pagina::after{content:"";display:block;width:3.2rem;height:3px;background:var(--oro);margin-top:.7rem;border-radius:2px}
+html:root:root .cab-pagina{background:linear-gradient(180deg,var(--cupula-claro),var(--cal));border-bottom:0}
+html:root:root .seccion--papel{background:var(--cal-2)}
+html:root:root .seccion--tinta{background:var(--cupula);color:#fff}
+html:root:root .seccion--tinta a{color:#fff}
+
+/* ---------- bloques plegables, avisos y tarjetas con esquinas suaves ---------- */
+html:root:root .lec-item{background:var(--papel);border:1px solid var(--linea);border-radius:var(--radio);padding:0 1.1rem;margin-bottom:.6rem}
+html:root:root .lec-item + .lec-item{border-top:1px solid var(--linea)}
+html:root:root .aviso,html:root:root .grupo,html:root:root .cofradia,html:root:root .lugar,html:root:root .atencion article,html:root:root .mediodia,html:root:root .coro-panel,html:root:root .aviso-conf,html:root:root .ros-guiado,html:root:root .rec-visor{border-radius:var(--radio)}
+html:root:root .mediodia,html:root:root .coro-panel{box-shadow:var(--sombra);border-color:transparent}
+
+/* ---------- pestañas de Oración como píldoras ---------- */
+html:root:root .ora-nav{border-bottom:0;gap:.45rem}
+html:root:root .ora-nav a{border:1px solid var(--linea);border-radius:999px;margin:0;padding:.55rem 1rem;background:var(--papel)}
+html:root:root .ora-nav a[aria-current="page"]{background:var(--cupula);border-color:var(--cupula);color:#fff}
+
+/* ---------- pie claro ---------- */
+html:root:root .pie{background:var(--cal-2);color:var(--tinta);border-top:4px solid var(--cupula)}
+html:root:root .pie a{color:var(--cupula);text-decoration-color:rgba(122,30,44,.35)}
+html:root:root .pie a:hover{color:var(--cupula-2)}
+html:root:root .pie h2{color:var(--oro);font-family:var(--rotulo);font-weight:600}
+html:root:root .pie-marca{border-bottom-color:var(--linea)}
+html:root:root .pie .legal,html:root:root .pie-legal,html:root:root .pie small{color:var(--tinta-2)}
+
+/* ---------- móvil ---------- */
+@media (max-width:860px){
+  html:root:root .navbar ul{background:var(--cupula)}
+  html:root:root .portada{min-height:auto}
+  html:root:root .arco-marco::after{background:linear-gradient(180deg,rgba(36,20,22,.55) 0%,rgba(36,20,22,.85) 100%)}
+}
+
+/* ---------- modo oscuro de la app: conserva el negro de verdad ---------- */
+html[data-bn][data-bn][data-bn] .navbar{background:#111;box-shadow:0 2px 0 #333}
+html[data-bn][data-bn][data-bn] .pie{background:#0b0b0b;color:#eee}
+html[data-bn][data-bn][data-bn] .cab-pagina{background:#000}
+html[data-bn][data-bn][data-bn] .lec-item{background:#111}
+html[data-bn][data-bn][data-bn] .ora-nav a{background:#111}
+html[data-bn][data-bn][data-bn] .seccion--tinta{background:#111}
+
+/* ajuste: cabecera alineada a la izquierda */
+html:root:root .cabecera .wrap{text-align:left}
+html:root:root .cabecera a{justify-items:start;text-align:left;width:max-content;max-width:100%}
+html:root:root .cabecera .nombre,html:root:root .cabecera .cab-lugar{text-align:left;margin-inline:0}
+html:root:root .pie-marca .rotulo{color:var(--tinta-2)!important}
+html:root:root .pie [data-t="foot.derechos"],html:root:root .pie [data-t="foot.dioc"],html:root:root .pie-base,html:root:root .pie-base *{color:var(--tinta-2)!important}
+
+/* ---------- legibilidad: nada que solo se vea al pasar el ratón ---------- */
+html:root:root .btn--claro{border-color:var(--cupula);color:var(--cupula);background:var(--papel)}
+html:root:root .btn--claro:hover{background:var(--cupula);color:#fff}
+html:root:root .seccion--tinta .btn--claro,html:root:root .portada .btn--claro{border-color:#fff;color:#fff;background:transparent}
+html:root:root .seccion--tinta .btn--claro:hover{background:#fff;color:var(--cupula)}
+html:root:root .pie-app{background:var(--papel);border:1px solid var(--linea);border-radius:var(--radio)}
+html:root:root .pie .btn--claro,html:root:root #btn-instalar{background:var(--cupula);border-color:var(--cupula);color:#fff}
+html:root:root .pie .btn--claro:hover,html:root:root #btn-instalar:hover{background:var(--cupula-2);border-color:var(--cupula-2);color:#fff}
+html:root:root .btn:not(.btn--solido):not(.btn--claro){background:var(--papel)}
+html:root:root .portada .btn:not(.btn--solido){background:transparent}
+html:root:root .rotulo{font-size:.8rem}
+html:root:root .utilidades .rotulo{color:var(--tinta)}
+html[data-bn][data-bn][data-bn] .btn--claro,html[data-bn][data-bn][data-bn] .btn:not(.btn--solido){background:transparent;border-color:#fff;color:#fff}
+html[data-bn][data-bn][data-bn] .pie-app{background:#111;border-color:#333}

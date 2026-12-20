@@ -1,0 +1,34 @@
+{
+ "cofradias": [
+  {
+   "logo": "imagenes/min/logo_cofradia1.svg",
+   "nombre": {
+    "es": "Cofradía de la Patrona (ejemplo)",
+    "va": "Cofradía de la Patrona (ejemplo)",
+    "en": "Cofradía de la Patrona (ejemplo)"
+   },
+   "descripcion": {
+    "es": "Breve descripción de la cofradía: a quién venera, cuándo sale en procesión y cómo hacerse cofrade.",
+    "va": "Breve descripción de la cofradía: a quién venera, cuándo sale en procesión y cómo hacerse cofrade.",
+    "en": "Breve descripción de la cofradía: a quién venera, cuándo sale en procesión y cómo hacerse cofrade."
+   },
+   "facebook": "",
+   "instagram": ""
+  },
+  {
+   "logo": "imagenes/min/logo_cofradia2.svg",
+   "nombre": {
+    "es": "Hermandad de Semana Santa (ejemplo)",
+    "va": "Hermandad de Semana Santa (ejemplo)",
+    "en": "Hermandad de Semana Santa (ejemplo)"
+   },
+   "descripcion": {
+    "es": "Breve descripción de la hermandad y de sus actos durante el año.",
+    "va": "Breve descripción de la hermandad y de sus actos durante el año.",
+    "en": "Breve descripción de la hermandad y de sus actos durante el año."
+   },
+   "facebook": "",
+   "instagram": ""
+  }
+ ]
+}

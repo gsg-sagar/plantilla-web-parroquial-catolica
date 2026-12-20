@@ -1,0 +1,30 @@
+<!--
+pagina: donativos
+titulo: Donativos y restauración del templo
+descripcion: Colabora con la {sitio.nombre_corto} de {sitio.localidad}: acción pastoral, caridad y conservación del templo.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[don.titulo]]</h1>
+  </div>
+</section>
+<section class="seccion seccion--tinta">
+  <div class="wrap">
+    <p class="lead" style="margin-bottom:2.2rem;max-width:44rem">[[don.lead]]</p>
+    <div class="iban-caja">
+      <div>
+        <span class="rotulo">[[don.cuenta]]</span>
+        <div class="iban" id="iban">{{IBAN}}</div>
+      </div>
+      <button class="btn btn--claro btn-copiar" id="copiar-iban" type="button">[[don.copiar]]</button>
+    </div>
+    <div class="iban-caja bizum-caja">
+      <div>
+        <span class="rotulo">[[don.bizum]]</span>
+        <div class="bizum-prox">[[don.bizumProx]]</div>
+      </div>
+      <span class="etiqueta-prox">[[don.proximamente]]</span>
+    </div>
+    <p style="margin-top:2rem;font-style:italic">[[don.gracias]]</p>
+  </div>
+</section>

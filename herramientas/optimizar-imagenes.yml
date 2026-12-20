@@ -1,0 +1,47 @@
+# Reduce automáticamente las fotos que se suben desde el panel de edición
+# (las fotos de móvil pesan varios MB y harían lenta la web).
+name: Optimizar imágenes subidas
+
+on:
+  push:
+    paths:
+      - 'imagenes/**'
+
+permissions:
+  contents: write
+
+jobs:
+  optimizar:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Reducir las imágenes nuevas o modificadas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+          ANTES="${{ github.event.before }}"
+          if [ -z "$ANTES" ] || [ "$ANTES" = "0000000000000000000000000000000000000000" ]; then exit 0; fi
+          git diff --name-only --diff-filter=AM "$ANTES" "${{ github.sha }}" -- imagenes \
+            | grep -iE '\.(jpe?g|png|webp)$' \
+            | while IFS= read -r f; do
+                [ -f "$f" ] || continue
+                ancho=$(identify -format '%w' "$f[0]" 2>/dev/null || echo 0)
+                peso=$(stat -c %s "$f")
+                if [ "$ancho" -gt 1600 ] || [ "$peso" -gt 400000 ]; then
+                  echo "Optimizando $f ($ancho px, $peso bytes)"
+                  convert "$f" -auto-orient -resize '1600x1600>' -strip -quality 82 "$f"
+                fi
+              done
+
+      - name: Guardar las imágenes optimizadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A imagenes
+          if git diff --cached --quiet; then echo "Nada que optimizar"; exit 0; fi
+          git commit -m "Optimizar imágenes subidas desde el panel"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

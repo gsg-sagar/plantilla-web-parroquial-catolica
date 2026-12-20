@@ -1,0 +1,49 @@
+{
+ "fotos": [
+  {
+   "imagen": "imagenes/hero.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "El templo parroquial (imagen de ejemplo)",
+    "va": "El templo parroquial (imagen de ejemplo)",
+    "en": "El templo parroquial (imagen de ejemplo)"
+   }
+  },
+  {
+   "imagen": "imagenes/fachada.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "La fachada (imagen de ejemplo)",
+    "va": "La fachada (imagen de ejemplo)",
+    "en": "La fachada (imagen de ejemplo)"
+   }
+  },
+  {
+   "imagen": "imagenes/interior.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "El interior (imagen de ejemplo)",
+    "va": "El interior (imagen de ejemplo)",
+    "en": "El interior (imagen de ejemplo)"
+   }
+  },
+  {
+   "imagen": "imagenes/capilla.webp",
+   "categoria": "capillas",
+   "titulo": {
+    "es": "La capilla (imagen de ejemplo)",
+    "va": "La capilla (imagen de ejemplo)",
+    "en": "La capilla (imagen de ejemplo)"
+   }
+  },
+  {
+   "imagen": "imagenes/adoracion.webp",
+   "categoria": "templo",
+   "titulo": {
+    "es": "Adoración eucarística (imagen de ejemplo)",
+    "va": "Adoración eucarística (imagen de ejemplo)",
+    "en": "Adoración eucarística (imagen de ejemplo)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "avisos": [
+  {
+   "fecha": "2026-12-01",
+   "destacado": true,
+   "titulo": {
+    "es": "Bienvenidos a la web de la parroquia",
+    "va": "Benvinguts a la web de la parròquia",
+    "en": "Welcome to the parish website"
+   },
+   "texto": {
+    "es": "Este es un aviso de ejemplo. Los avisos se escriben desde el panel de edición y desaparecen solos en la fecha de caducidad.",
+    "va": "Este és un avís d'exemple.",
+    "en": "This is an example notice."
+   },
+   "imagen": "",
+   "enlace": "",
+   "caduca": ""
+  }
+ ]
+}

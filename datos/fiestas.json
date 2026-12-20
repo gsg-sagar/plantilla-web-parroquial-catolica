@@ -1,0 +1,31 @@
+{
+ "fiestas": [
+  {
+   "titulo": {
+    "es": "Fiestas patronales (ejemplo)",
+    "va": "Festes patronals (exemple)",
+    "en": "Patron saint festivities (example)"
+   },
+   "nota": {
+    "es": "",
+    "va": "",
+    "en": ""
+   },
+   "regla": "domingo",
+   "mes": 9,
+   "n": 2,
+   "dias": 4,
+   "desde": -1
+  },
+  {
+   "titulo": {
+    "es": "Semana Santa",
+    "va": "Setmana Santa",
+    "en": "Holy Week"
+   },
+   "regla": "pascua",
+   "desde": -7,
+   "dias": 8
+  }
+ ]
+}

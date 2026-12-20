@@ -1,0 +1,100 @@
+{
+ "lugares": [
+  {
+   "id": "iglesia",
+   "nombre": {
+    "es": "Iglesia parroquial",
+    "va": "Església parroquial",
+    "en": "Parish church"
+   },
+   "tipo": {
+    "es": "Sede parroquial",
+    "va": "Seu parroquial",
+    "en": "Parish church"
+   },
+   "direccion": "Plaza Mayor, 1 · 00000 Villaejemplo",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Plaza+Mayor+1+Villaejemplo",
+   "imagen": "imagenes/fachada.webp"
+  },
+  {
+   "id": "capilla",
+   "nombre": {
+    "es": "Capilla de Ejemplo",
+    "va": "Capella d'Exemple",
+    "en": "Example Chapel"
+   },
+   "tipo": {
+    "es": "Capilla",
+    "va": "Capella",
+    "en": "Chapel"
+   },
+   "direccion": "Calle de la Ermita, s/n · 00000 Villaejemplo",
+   "mapa": "https://www.google.com/maps/search/?api=1&query=Villaejemplo",
+   "imagen": "imagenes/capilla.webp"
+  }
+ ],
+ "celebraciones": [
+  {
+   "lugar": "iglesia",
+   "tipo": "misa",
+   "dias": [
+    "lun",
+    "mar",
+    "mie",
+    "jue",
+    "vie"
+   ],
+   "hora": "19:30"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "misa",
+   "dias": [
+    "sab"
+   ],
+   "hora": "19:30"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "misa",
+   "dias": [
+    "dom"
+   ],
+   "hora": "12:00"
+  },
+  {
+   "lugar": "capilla",
+   "tipo": "misa",
+   "dias": [
+    "dom"
+   ],
+   "hora": "10:00"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "adoracion",
+   "dias": [
+    "jue"
+   ],
+   "hora": "19:00"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "despacho",
+   "dias": [
+    "mar",
+    "jue"
+   ],
+   "hora": "18:00"
+  },
+  {
+   "lugar": "iglesia",
+   "tipo": "caritas",
+   "dias": [
+    "mie"
+   ],
+   "hora": "10:00"
+  }
+ ],
+ "cambios": []
+}

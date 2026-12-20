@@ -1,0 +1,155 @@
+<!--
+pagina: oracion
+titulo: Oración de cada día: lecturas de la misa y Liturgia de las Horas
+descripcion: Lecturas de la misa del día, rosario, oraciones y Oficio divino para rezar con la {sitio.nombre_corto}.
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[ora.titulo]]</h1>
+    <p class="lead">[[ora.lead]]</p>
+  </div>
+</section>
+<section class="seccion" style="padding-top:2rem">
+  <div class="wrap">
+    <section class="ora-hoy" id="hoy" aria-label="{{t:ora.hoy}}">
+      <div class="ora-santo" id="ora-santo" hidden>
+        <h2 class="rotulo rotulo--cupula">[[ora.santo]]</h2>
+        <p class="ora-celebra" id="ora-celebra" hidden></p>
+        <h3 id="santo-nombre" hidden></h3>
+        <p id="santo-resena"></p>
+        <p class="lec-fuente"><a id="santo-enlace" href="#" target="_blank" rel="noopener">[[ora.leerMas]]</a> · <span id="santo-otros"></span> <span>[[ora.santoFuente]]</span></p>
+      </div>
+      <div class="ora-palabra" id="ora-palabra" hidden>
+        <h2 class="rotulo rotulo--cupula">[[ora.palabra]]</h2>
+        <blockquote id="palabra-texto"></blockquote>
+        <p class="palabra-cita" id="palabra-cita"></p>
+        <p class="lec-fuente">[[ora.palabraFuente]]</p>
+      </div>
+      <div class="ora-intencion" id="ora-intencion" hidden>
+        <h2 class="rotulo rotulo--cupula">[[ora.intencionMes]]</h2>
+        <h3 id="intencion-titulo"></h3>
+        <p id="intencion-texto"></p>
+        <p class="lec-fuente"><span>[[ora.intencionFuente]]</span></p>
+      </div>
+    </section>
+    <nav class="ora-nav" aria-label="{{t:ora.secciones}}">
+      <a href="#lecturas" data-panel="lecturas">[[ora.tab.lecturas]]</a>
+      <a href="#oficio" data-panel="oficio">[[ora.tab.oficio]]</a>
+      <a href="#rosario" data-panel="rosario">[[ora.tab.rosario]]</a>
+      <a href="#oraciones" data-panel="oraciones">[[ora.tab.oraciones]]</a>
+      <a href="#misa" data-panel="misa">[[ora.tab.misa]]</a>
+      <a href="#viacrucis" data-panel="viacrucis" hidden>[[ora.tab.viacrucis]]</a>
+      <a href="#novena" data-panel="novena" hidden>[[ora.tab.novena]]</a>
+      <a href="#confesion" data-panel="confesion">[[ora.tab.confesion]]</a>
+    </nav>
+    <section class="lecturas-pag ora-panel" id="lecturas">
+      <h2>[[ora.lecturas]]</h2>
+      <p class="lec-dia" id="lec-dia"></p>
+      <div id="lec-cuerpo" class="lec-cuerpo" hidden></div>
+      <p class="oficio-enlaces"><a class="enlace-flecha flecha" id="lec-enlace" href="https://www.vaticannews.va/es/evangelio-de-hoy.html" target="_blank" rel="noopener">[[ora.vn]]</a></p>
+    </section>
+    <section class="oficio ora-panel" id="oficio">
+      <h2>[[hor.oficio.titulo]]</h2>
+      <p class="navi-lead">[[hor.oficio.lead]]</p>
+      <p class="oficio-horas">[[hor.oficio.horas_h]]</p>
+      <div class="horas-hoy" id="horas-hoy" hidden>
+        <h3 class="rotulo">[[hh.titulo]]</h3>
+        <div class="horas-tabs" role="tablist">
+          <button type="button" role="tab" data-hora="laudes">[[hh.laudes]]</button>
+          <button type="button" role="tab" data-hora="visperas">[[hh.visperas]]</button>
+          <button type="button" role="tab" data-hora="completas">[[hh.completas]]</button>
+        </div>
+        <article class="hora-texto" id="hora-texto" aria-live="polite"></article>
+        <p class="lec-fuente" id="horas-fuente"></p>
+      </div>
+      <div id="oficio-parroquia" hidden><h3 class="rotulo">[[hor.oficio.parroquia]]</h3><ul class="oficio-lista"></ul></div>
+      <h3 class="rotulo">[[hor.oficio.rezar]]</h3>
+      <p class="oficio-enlaces"><a class="btn flecha" href="https://www.eltestigofiel.org/index.php?idu=lt_liturgia" target="_blank" rel="noopener">[[hh.otras]]</a> <a class="enlace-flecha flecha" href="https://www.usccb.org/es/prayer-and-worship/liturgy-of-the-hours" target="_blank" rel="noopener">[[hor.oficio.enl1]]</a> <a class="enlace-flecha flecha" href="https://www.aciprensa.com/recurso/476/laudes-y-visperas" target="_blank" rel="noopener">[[hor.oficio.enl2]]</a></p>
+      <p class="lec-fuente">[[hor.oficio.nota]]</p>
+    </section>
+    <section class="rosario ora-panel" id="rosario">
+      <h2>[[ros.titulo]]</h2>
+      <p class="navi-lead">[[ros.lead]]</p>
+      <div class="horas-tabs" role="tablist" id="ros-tabs">
+        <button type="button" role="tab" data-serie="gozosos">[[ros.gozosos]]</button>
+        <button type="button" role="tab" data-serie="luminosos">[[ros.luminosos]]</button>
+        <button type="button" role="tab" data-serie="dolorosos">[[ros.dolorosos]]</button>
+        <button type="button" role="tab" data-serie="gloriosos">[[ros.gloriosos]]</button>
+      </div>
+      <p class="ros-hoy" id="ros-hoy"></p>
+      <ol class="ros-misterios" id="ros-misterios"></ol>
+      <div class="ros-acciones">
+        <button type="button" class="btn btn--solido" id="ros-guiar" aria-expanded="false">[[ros.guiado]]</button>
+        <a class="enlace-flecha flecha" href="https://radiomaria.es/directo/" target="_blank" rel="noopener"><span>[[ros.radio]]</span></a>
+      </div>
+      <div class="ros-guiado" id="ros-guiado" hidden>
+        <div class="coro-barra" id="coro-barra" hidden role="region" aria-label="{{t:coro.boton}}">
+          <p class="coro-estado" id="coro-estado" aria-live="polite"></p>
+          <p class="coro-texto" id="coro-texto"></p>
+          <div class="coro-acciones"><button type="button" class="btn btn--solido coro-sigue" id="coro-sigue"><i id="coro-relleno"></i><span>[[coro.sigue]]</span></button><button type="button" class="btn" id="coro-parar">[[coro.parar]]</button></div>
+        </div>
+        <p class="navi-lead">[[ros.guiadoLead]]</p>
+        <p class="lec-fuente">[[ros.vozNota]]</p>
+        <div class="ros-progreso" id="ros-progreso"><span id="ros-cuenta"></span><span class="ros-barra"><i id="ros-barra"></i></span><button type="button" class="btn btn-voz" id="ros-play" aria-pressed="false"><span>[[ros.escucharTodo]]</span></button><button type="button" class="btn" id="coro-abrir" aria-expanded="false" aria-controls="coro-panel"><span>[[coro.boton]]</span></button><button type="button" class="btn" id="ros-reset">[[ros.reiniciar]]</button></div>
+        <div class="coro-panel" id="coro-panel" hidden>
+          <p class="navi-lead">[[coro.lead]]</p>
+          <fieldset><legend>[[coro.rol]]</legend>
+            <label><input type="radio" name="coro-rol" value="responde" checked> <span>[[coro.yoResponde]]</span></label>
+            <label><input type="radio" name="coro-rol" value="guia"> <span>[[coro.yoGuia]]</span></label>
+          </fieldset>
+          <fieldset><legend>[[coro.avance]]</legend>
+            <label><input type="radio" name="coro-modo" value="boton" checked> <span>[[coro.modoBoton]]</span></label>
+            <label><input type="radio" name="coro-modo" value="pausa"> <span>[[coro.modoPausa]]</span></label>
+            <label class="coro-vel"><span>[[coro.ritmo]]</span> <select id="coro-vel"><option value="despacio">{{t:coro.despacio}}</option><option value="normal" selected>{{t:coro.normal}}</option><option value="rapido">{{t:coro.rapido}}</option></select></label>
+          </fieldset>
+          <button type="button" class="btn btn--solido" id="coro-empezar">[[coro.empezar]]</button>
+        </div>
+        <ol class="ros-pasos-g" id="ros-pasos-g"></ol>
+        <p class="lec-fuente"><span>[[ros.metodo]]</span></p>
+      </div>
+      <p class="lec-fuente">[[ros.nota]]</p>
+      <details class="lec-item"><summary>[[ros.como]]</summary><ol class="ros-pasos">[[ros.pasos_h]]</ol></details>
+      <div id="ros-oraciones"></div>
+      <p class="lec-fuente" id="ros-solo-es"></p>
+    </section>
+    <section class="oraciones ora-panel" id="oraciones">
+      <h2>[[orc.titulo]]</h2>
+      <p class="navi-lead">[[orc.lead]]</p>
+      <div id="orc-lista"></div>
+      <p class="lec-fuente" id="orc-solo-es"></p>
+      <p class="lec-fuente"><span>[[lat.fuente]]</span></p>
+    </section>
+    <section class="ora-panel" id="misa">
+      <h2>[[misa.titulo]]</h2>
+      <p class="navi-lead">[[misa.lead]]</p>
+      <div class="misa-herr"><button type="button" class="btn btn--solido" id="misa-grande" aria-pressed="false"><span>[[misa.grande]]</span></button></div>
+      <div class="misa" id="misa-texto"><p class="vacio">[[common.cargando]]</p></div>
+      <p class="lec-fuente" id="misa-fuente"></p>
+    </section>
+    <section class="ora-panel" id="viacrucis">
+      <h2>[[vc.titulo]]</h2>
+      <p class="navi-lead">[[vc.lead]]</p>
+      <div class="ros-progreso guia-barra"><span id="vc-cuenta"></span><button type="button" class="btn btn-voz" id="vc-play" aria-pressed="false"><span>[[ros.escucharTodo]]</span></button></div>
+      <ol class="vc-lista" id="vc-lista"><li class="vacio">[[common.cargando]]</li></ol>
+      <p class="lec-fuente" id="vc-solo-es"></p>
+    </section>
+    <section class="ora-panel" id="novena">
+      <h2 id="nov-titulo">[[nov.titulo]]</h2>
+      <p class="navi-lead" id="nov-lead">[[nov.lead]]</p>
+      <div id="nov-cuerpo"><p class="vacio">[[common.cargando]]</p></div>
+    </section>
+    <section class="ora-panel" id="confesion">
+      <h2>[[conf.titulo]]</h2>
+      <div class="aviso-conf"><p id="conf-aviso"></p><a class="enlace-flecha flecha" href="contacto.html">[[conf.contacto]]</a></div>
+      <h3 class="rotulo">[[conf.pasos]]</h3>
+      <ol class="conf-pasos" id="conf-pasos"></ol>
+      <details class="lec-item"><summary>[[conf.dialogo]]</summary><div class="lec-texto"><ol class="conf-dialogo" id="conf-dialogo"></ol></div></details>
+      <h3 class="rotulo">[[conf.examen]]</h3>
+      <p class="navi-lead">[[conf.examenLead]]</p>
+      <div id="conf-examen"></div>
+      <h3 class="rotulo">[[conf.contricion]]</h3>
+      <div class="lec-texto" id="conf-contricion"></div>
+      <p class="lec-fuente" id="conf-solo-es"></p>
+    </section>
+  </div>
+</section>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es" data-lit="verde">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var d=document.documentElement,l=localStorage.getItem('lit');if(l)d.setAttribute('data-lit',l);if(localStorage.getItem('bn')==='1'&&(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))d.setAttribute('data-bn','');}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRIPCION}}">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="canonical" href="{{CANONICA}}">
+<meta name="author" content="{sitio.nombre_corto} — {sitio.localidad}">
+<meta name="geo.placename" content="{sitio.localidad}, {sitio.provincia}">
+<meta name="geo.position" content="{sitio.geo.lat};{sitio.geo.lon}">
+<meta name="theme-color" content="#2F3A63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="{sitio.app_nombre}">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{sitio.nombre_corto} — {sitio.localidad}">
+<meta property="og:title" content="{{OG_TITULO}} · {sitio.nombre_corto}">
+<meta property="og:description" content="{{DESCRIPCION}}">
+<meta property="og:url" content="{{CANONICA}}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="{sitio.dominio}/imagenes/min/hero-1100.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/estilo.css">
+<link rel="stylesheet" href="assets/css/tema.css">
+<script>document.documentElement.classList.add('js')</script>
+{{EXTRA_HEAD}}
+</head>
+<body data-pagina="{{PAGINA}}">
+<a class="saltar" href="#contenido">[[nav.saltar]]</a>
+<div class="banda" aria-hidden="true"></div>
+
+<div class="utilidades" role="region" aria-label="{{t:a11y.utilidades}}">
+  <div class="wrap">
+    <p class="dia-lit" style="margin:0"><span class="punto" aria-hidden="true"></span><span class="rotulo" id="dia-lit"></span></p>
+    <div class="herramientas">
+      {{REDES_ICONOS}}
+      <button type="button" class="btn-bn" id="btn-bn" aria-pressed="false" hidden title="{{t:app.bn}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span class="sr" data-t="app.bn">{{t:app.bn}}</span></button>
+      <div class="idiomas" role="group" aria-label="{{t:nav.idioma}}" data-t-aria="nav.idioma">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="va" aria-pressed="false">VAL</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="cabecera">
+  <div class="wrap">
+    <a href="./" aria-label="{{t:nav.inicio}}">
+      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <span class="nombre">[[site.nombre]]</span>
+      <span class="cab-lugar rotulo"><span data-t="site.lugar">{{t:site.lugar}}</span><span class="lema"> · <span data-t="site.lema">{{t:site.lema}}</span></span></span>
+    </a>
+  </div>
+</header>
+
+<nav class="navbar" aria-label="Principal">
+  <div class="wrap">
+    <button class="nav-boton" type="button" aria-expanded="false" aria-controls="menu-principal"><span data-t="nav.menu">{{t:nav.menu}}</span><i aria-hidden="true"></i></button>
+    <ul id="menu-principal">
+        {{NAV}}
+    </ul>
+  </div>
+</nav>
+
+<main id="contenido">
+{{CONTENIDO}}
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div class="pie-marca">
+      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <div><b data-t="site.nombre">{{t:site.nombre}}</b><span class="rotulo" data-t="site.lema" style="color:#B9AE99">{{t:site.lema}}</span></div>
+    </div>
+    <div class="pie-app" id="pie-app" hidden>
+      <div><b data-t="app.titulo">{{t:app.titulo}}</b><p data-t="app.texto">{{t:app.texto}}</p><p class="pie-ios" id="pie-ios" hidden data-t="app.ios">{{t:app.ios}}</p></div>
+      <button type="button" class="btn btn--claro" id="btn-instalar" hidden data-t="app.instalar">{{t:app.instalar}}</button>
+    </div>
+    <div class="pie-rejilla">
+      <div>
+        <h2>[[foot.visitanos]]</h2>
+        <address>{sitio.direccion.calle}<br>{sitio.direccion.cp} {sitio.localidad}<br>{sitio.provincia}</address>
+        <p><a class="flecha" href="{sitio.mapa}" target="_blank" rel="noopener" data-t="common.comoLlegar">{{t:common.comoLlegar}}</a></p>
+      </div>
+      <div>
+        <h2>[[con.despacho]]</h2>
+        <address data-bind="despacho">{{DESPACHO}}</address>
+        <p><a class="red-texto" data-bind="email" href="mailto:{{EMAIL}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.2"/><path d="m4 7 8 6 8-6"/></svg><span>{{EMAIL_WBR}}</span></a></p>
+      </div>
+      <div>
+        <h2>[[con.redes]]</h2>
+        <ul class="lista-redes">{{REDES_LISTA}}</ul>
+      </div>
+      <div>
+        <h2>[[con.obispado]]</h2>
+        <p>{{OB_TEL}}</p>
+        <p>{{OB_MAIL}}</p>
+        <p>{{OB_DIR}}</p>
+        <p><a class="flecha" href="{{OB_WEB}}" target="_blank" rel="noopener">{{OB_WEB_TXT}}</a></p>
+      </div>
+    </div>
+    <div class="pie-base">
+      <span data-t="foot.derechos">{{t:foot.derechos}}</span>
+      <span><a href="politica.html" data-t="foot.privacidad">{{t:foot.privacidad}}</a> · <span data-t="foot.dioc">{{t:foot.dioc}}</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

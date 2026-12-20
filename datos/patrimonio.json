@@ -1,0 +1,43 @@
+{
+ "estaciones": [
+  {
+   "titulo": {
+    "es": "La fachada",
+    "va": "La façana",
+    "en": "The façade"
+   },
+   "imagen": "imagenes/fachada.webp",
+   "texto": {
+    "es": "Empieza el recorrido por la puerta principal. Cuenta aquí qué se ve desde fuera.",
+    "va": "Empieza el recorrido por la puerta principal. Cuenta aquí qué se ve desde fuera.",
+    "en": "Empieza el recorrido por la puerta principal. Cuenta aquí qué se ve desde fuera."
+   }
+  },
+  {
+   "titulo": {
+    "es": "La nave",
+    "va": "La nau",
+    "en": "The nave"
+   },
+   "imagen": "imagenes/interior.webp",
+   "texto": {
+    "es": "Describe el interior del templo y su arquitectura.",
+    "va": "Describe el interior del templo y su arquitectura.",
+    "en": "Describe el interior del templo y su arquitectura."
+   }
+  },
+  {
+   "titulo": {
+    "es": "El retablo",
+    "va": "El retaule",
+    "en": "The altarpiece"
+   },
+   "imagen": "imagenes/organo.webp",
+   "texto": {
+    "es": "La pieza más importante del templo y su historia.",
+    "va": "La pieza más importante del templo y su historia.",
+    "en": "La pieza más importante del templo y su historia."
+   }
+  }
+ ]
+}

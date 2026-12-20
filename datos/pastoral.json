@@ -1,0 +1,182 @@
+{
+ "grupos": [
+  {
+   "id": "comunion",
+   "categoria": "ninos",
+   "logo": "imagenes/min/logo_comunion.svg",
+   "nombre": {
+    "es": "Catequesis de Primera Comunión",
+    "va": "Catequesis de Primera Comunión",
+    "en": "Catequesis de Primera Comunión"
+   },
+   "subtitulo": {
+    "es": "Iniciación cristiana",
+    "va": "Iniciación cristiana",
+    "en": "Iniciación cristiana"
+   },
+   "descripcion": {
+    "es": "Preparación de niños y niñas para recibir por primera vez la Eucaristía.",
+    "va": "Preparación de niños y niñas para recibir por primera vez la Eucaristía.",
+    "en": "Preparación de niños y niñas para recibir por primera vez la Eucaristía."
+   },
+   "horario": {
+    "es": "Martes, de 17:30 a 18:30 h",
+    "va": "Martes, de 17:30 a 18:30 h",
+    "en": "Martes, de 17:30 a 18:30 h"
+   },
+   "dias": [
+    "mar"
+   ],
+   "desde": "17:30",
+   "hasta": "18:30",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "confirmacion",
+   "categoria": "jovenes",
+   "logo": "imagenes/min/logo_confirmacion.svg",
+   "nombre": {
+    "es": "Confirmación",
+    "va": "Confirmación",
+    "en": "Confirmación"
+   },
+   "subtitulo": {
+    "es": "Jóvenes",
+    "va": "Jóvenes",
+    "en": "Jóvenes"
+   },
+   "descripcion": {
+    "es": "Camino de preparación para recibir el sacramento de la Confirmación.",
+    "va": "Camino de preparación para recibir el sacramento de la Confirmación.",
+    "en": "Camino de preparación para recibir el sacramento de la Confirmación."
+   },
+   "horario": {
+    "es": "Viernes, de 20:00 a 21:00 h",
+    "va": "Viernes, de 20:00 a 21:00 h",
+    "en": "Viernes, de 20:00 a 21:00 h"
+   },
+   "dias": [
+    "vie"
+   ],
+   "desde": "20:00",
+   "hasta": "21:00",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "adultos",
+   "categoria": "adultos",
+   "logo": "imagenes/min/logo_adultos.svg",
+   "nombre": {
+    "es": "Formación de adultos",
+    "va": "Formación de adultos",
+    "en": "Formación de adultos"
+   },
+   "subtitulo": {
+    "es": "Grupo de fe",
+    "va": "Grupo de fe",
+    "en": "Grupo de fe"
+   },
+   "descripcion": {
+    "es": "Encuentros para profundizar en la fe a partir de la Palabra de Dios.",
+    "va": "Encuentros para profundizar en la fe a partir de la Palabra de Dios.",
+    "en": "Encuentros para profundizar en la fe a partir de la Palabra de Dios."
+   },
+   "horario": {
+    "es": "Lunes alternos, 20:30 h",
+    "va": "Lunes alternos, 20:30 h",
+    "en": "Lunes alternos, 20:30 h"
+   },
+   "dias": [
+    "lun"
+   ],
+   "desde": "20:30",
+   "hasta": "21:30",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "caridad",
+   "categoria": "servicio",
+   "logo": "imagenes/min/logo_caridad.svg",
+   "nombre": {
+    "es": "Cáritas parroquial",
+    "va": "Cáritas parroquial",
+    "en": "Cáritas parroquial"
+   },
+   "subtitulo": {
+    "es": "Acción caritativa",
+    "va": "Acción caritativa",
+    "en": "Acción caritativa"
+   },
+   "descripcion": {
+    "es": "Acogida y acompañamiento a personas y familias en dificultad.",
+    "va": "Acogida y acompañamiento a personas y familias en dificultad.",
+    "en": "Acogida y acompañamiento a personas y familias en dificultad."
+   },
+   "horario": {
+    "es": "Miércoles, de 10:00 a 12:00 h",
+    "va": "Miércoles, de 10:00 a 12:00 h",
+    "en": "Miércoles, de 10:00 a 12:00 h"
+   },
+   "dias": [
+    "mie"
+   ],
+   "desde": "10:00",
+   "hasta": "12:00",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "enfermos",
+   "categoria": "servicio",
+   "logo": "imagenes/min/logo_enfermos.svg",
+   "nombre": {
+    "es": "Visitadores de enfermos",
+    "va": "Visitadores de enfermos",
+    "en": "Visitadores de enfermos"
+   },
+   "subtitulo": {
+    "es": "Pastoral de la salud",
+    "va": "Pastoral de la salud",
+    "en": "Pastoral de la salud"
+   },
+   "descripcion": {
+    "es": "Acompañamos a los enfermos y mayores en casa y les llevamos la Comunión.",
+    "va": "Acompañamos a los enfermos y mayores en casa y les llevamos la Comunión.",
+    "en": "Acompañamos a los enfermos y mayores en casa y les llevamos la Comunión."
+   },
+   "horario": {
+    "es": "Contactar con el despacho",
+    "va": "Contactar con el despacho",
+    "en": "Contactar con el despacho"
+   },
+   "dias": [],
+   "desde": "",
+   "hasta": "",
+   "enlace": "",
+   "enlace_texto": {
+    "es": "",
+    "va": "",
+    "en": ""
+   }
+  }
+ ]
+}

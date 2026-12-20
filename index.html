@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es" data-lit="verde">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var d=document.documentElement,l=localStorage.getItem('lit');if(l)d.setAttribute('data-lit',l);if(localStorage.getItem('bn')==='1'&&(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true))d.setAttribute('data-bn','');}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parroquia San Ejemplo de Villaejemplo · Horarios de misa</title>
+<meta name="description" content="Parroquia de San Ejemplo (Villaejemplo). Horarios de misa, avisos, catequesis, oración del día y vida de la comunidad.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tu-usuario.github.io/plantilla-web-parroquial/">
+<meta name="author" content="Parroquia San Ejemplo — Villaejemplo">
+<meta name="geo.placename" content="Villaejemplo, Provincia de Ejemplo">
+<meta name="geo.position" content="40.4168;-3.7038">
+<meta name="theme-color" content="#2F3A63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Parroquia">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parroquia San Ejemplo — Villaejemplo">
+<meta property="og:title" content="Parroquia San Ejemplo | Villaejemplo · Parroquia San Ejemplo">
+<meta property="og:description" content="Parroquia de San Ejemplo (Villaejemplo). Horarios de misa, avisos, catequesis, oración del día y vida de la comunidad.">
+<meta property="og:url" content="https://tu-usuario.github.io/plantilla-web-parroquial/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://tu-usuario.github.io/plantilla-web-parroquial/imagenes/min/hero-1100.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/estilo.css">
+<link rel="stylesheet" href="assets/css/tema.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Church",
+  "name": "Parroquia de San Ejemplo",
+  "url": "https://tu-usuario.github.io/plantilla-web-parroquial/",
+  "description": "Parroquia de San Ejemplo (Villaejemplo). Horarios de misa, avisos, catequesis, oración del día y vida de la comunidad.",
+  "image": "https://tu-usuario.github.io/plantilla-web-parroquial/imagenes/min/hero-1100.webp",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Plaza Mayor, 1",
+    "addressLocality": "Villaejemplo",
+    "addressRegion": "Provincia de Ejemplo",
+    "postalCode": "00000",
+    "addressCountry": "ES"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.4168,
+    "longitude": -3.7038
+  },
+  "openingHours": [
+    "Mo 19:30",
+    "Tu 19:30",
+    "We 19:30",
+    "Th 19:30",
+    "Fr 19:30",
+    "Sa 19:30",
+    "Su 12:00"
+  ],
+  "sameAs": [
+    "https://www.instagram.com/",
+    "https://www.facebook.com/"
+  ]
+}
+</script>
+<link rel="preload" as="image" href="imagenes/min/hero-1100.webp" type="image/webp" fetchpriority="high">
+</head>
+<body data-pagina="inicio">
+<a class="saltar" href="#contenido" data-t="nav.saltar">Saltar al contenido</a>
+<div class="banda" aria-hidden="true"></div>
+
+<div class="utilidades" role="region" aria-label="Día litúrgico, redes e idioma">
+  <div class="wrap">
+    <p class="dia-lit" style="margin:0"><span class="punto" aria-hidden="true"></span><span class="rotulo" id="dia-lit"></span></p>
+    <div class="herramientas">
+      <div class="redes-iconos"><a class="red red--instagram" data-bind="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.1" cy="6.9" r="1" fill="currentColor" stroke="none"/></svg></a><a class="red red--facebook" data-bind="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.9"/><path d="M13.3 20.9v-7.3h2.4l.4-2.8h-2.8V9.2c0-.8.3-1.4 1.4-1.4h1.5V5.3c-.3 0-1.1-.1-2.1-.1-2.2 0-3.6 1.3-3.6 3.7v1.9H8v2.8h2.5v7.3" stroke-linejoin="round"/></svg></a></div>
+      <button type="button" class="btn-bn" id="btn-bn" aria-pressed="false" hidden title="Modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span class="sr" data-t="app.bn">Modo oscuro</span></button>
+    </div>
+  </div>
+</div>
+
+<header class="cabecera">
+  <div class="wrap">
+    <a href="./" aria-label="Inicio">
+      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <span class="nombre" data-t="site.nombre">Parroquia de San Ejemplo</span>
+      <span class="cab-lugar rotulo"><span data-t="site.lugar">Villaejemplo</span><span class="lema"> · <span data-t="site.lema">Iglesia parroquial</span></span></span>
+    </a>
+  </div>
+</header>
+
+<nav class="navbar" aria-label="Principal">
+  <div class="wrap">
+    <button class="nav-boton" type="button" aria-expanded="false" aria-controls="menu-principal"><span data-t="nav.menu">Menú</span><i aria-hidden="true"></i></button>
+    <ul id="menu-principal">
+        <li><a href="horarios.html" data-t="nav.horarios">Horarios y calendario</a></li>
+        <li><a href="avisos.html" data-t="nav.avisos">Avisos</a></li>
+        <li><a href="oracion.html" data-t="nav.oracion">Oración</a></li>
+        <li><a href="pastoral.html" data-t="nav.pastoral">Pastoral</a></li>
+        <li><a href="cofradias.html" data-t="nav.cofradias">Cofradías</a></li>
+        <li><a href="historia.html" data-t="nav.historia">Historia</a></li>
+        <li><a href="galeria.html" data-t="nav.galeria">Galería</a></li>
+        <li><a href="contacto.html" data-t="nav.contacto">Contacto</a></li>
+        <li><a href="donativos.html" data-t="nav.donativos">Donativos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="contenido">
+<section class="portada">
+  <div class="wrap portada-rejilla">
+    <div>
+      <p class="rotulo rotulo--cupula anim" data-t="home.eyebrow">Villaejemplo · Arciprestazgo de Ejemplo</p>
+      <h1 class="anim" data-t="home.h1_h">Una comunidad que celebra, <em>acompaña y sirve</em></h1>
+      <p class="lead anim" data-t="home.lead">Somos la comunidad cristiana de Villaejemplo. Aquí encontrarás los horarios de misa, los avisos y todo lo que ocurre en la vida parroquial.</p>
+      <div class="btn-fila anim">
+        <a class="btn btn--solido flecha" href="horarios.html" data-t="home.btnHorarios">Horarios de misa</a>
+        <a class="btn" href="avisos.html" data-t="home.btnAvisos">Ver avisos</a>
+      </div>
+    </div>
+    <div class="arco-marco">
+      <figure class="arco" style="margin:0"><img src="imagenes/min/hero-1100.webp" width="1100" height="825" alt="El templo de la Parroquia San Ejemplo" style="object-position:46% 40%" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="proximas" aria-labelledby="prox-t">
+  <div class="wrap">
+    <div class="proximas-tit">
+      <h2 id="prox-t" class="rotulo rotulo--cupula" style="margin:0" data-t="home.proximas">Próximas celebraciones</h2>
+      <a class="enlace-flecha flecha" href="horarios.html" style="align-self:flex-start" data-t="home.todosHorarios">Todos los horarios</a>
+    </div>
+    <ul id="proximas-lista"><li class="vacio" data-t="common.cargando">Cargando…</li></ul>
+  </div>
+</section>
+
+<section class="momento" id="momento" hidden aria-label="Oración del momento">
+  <div class="wrap">
+    <a class="novena-aviso" id="novena-aviso" href="oracion.html#novena" hidden></a>
+    <article class="mediodia" id="mediodia" hidden>
+      <div class="mediodia-cab"><span class="rotulo rotulo--cupula" id="mediodia-rotulo"></span><h2 id="mediodia-titulo"></h2></div>
+      <div class="mediodia-texto" id="mediodia-texto"></div>
+    </article>
+  </div>
+</section>
+
+<section class="esta-semana" id="esta-semana" hidden aria-labelledby="es-t">
+  <div class="wrap">
+    <div class="proximas-tit">
+      <h2 id="es-t" class="rotulo rotulo--cupula" style="margin:0" data-t="home.semanaTit">Esta semana en la parroquia</h2>
+      <a class="enlace-flecha flecha" href="horarios.html#semana" style="align-self:flex-start" data-t="home.semanaVer">Ver el calendario</a>
+    </div>
+    <ul class="es-lista" id="es-lista"></ul>
+  </div>
+</section>
+
+<section class="lecturas-hoy" aria-labelledby="lec-t">
+  <div class="wrap lecturas-fila">
+    <div>
+      <h2 id="lec-t" class="rotulo rotulo--cupula" style="margin:0" data-t="home.lecturas">Lecturas de hoy</h2>
+      <p class="lec-dia" id="lec-dia"></p>
+    </div>
+    <figure class="versiculo" id="versiculo" hidden>
+      <blockquote id="versiculo-texto"></blockquote>
+      <figcaption id="versiculo-cita"></figcaption>
+    </figure>
+    <div class="lecturas-acc">
+      <a class="btn flecha" href="oracion.html#lecturas" data-t="home.lecturasBtn">Leer las lecturas de hoy</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="wrap dos-col">
+    <div class="cab-seccion">
+      <span class="rotulo rotulo--cupula" data-t="nav.avisos">Avisos</span>
+      <h2 data-t="home.avisosTitulo">Avisos recientes</h2>
+      <a class="enlace-flecha flecha" href="avisos.html" data-t="home.avisosTodos">Todos los avisos</a>
+    </div>
+    <div class="avisos-lista" id="avisos-home"><p class="vacio" data-t="common.cargando">Cargando…</p></div>
+  </div>
+</section>
+
+<section class="seccion seccion--papel">
+  <div class="wrap imagen-texto">
+    <figure>
+      <img src="imagenes/interior.webp" width="1280" height="960" loading="lazy" alt="El interior (imagen de ejemplo)">
+      <figcaption data-t="his.nave.cap">El interior (imagen de ejemplo)</figcaption>
+    </figure>
+    <div>
+      <span class="rotulo rotulo--cupula" style="display:block;margin-bottom:.9rem" data-t="home.temploEyebrow">El templo</span>
+      <h2 class="titular-pagina" style="font-size:clamp(2rem,4.4vw,3rem)" data-t="home.temploTitulo">Nuestro templo</h2>
+      <p class="lead" data-t="home.temploTexto">Escribe aquí dos líneas sobre vuestro templo: cuándo se construyó, qué lo hace especial y qué se puede visitar.</p>
+      <a class="enlace-flecha flecha" href="historia.html" data-t="home.temploEnlace">Conocer la historia</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="wrap dos-col">
+    <div class="cab-seccion">
+      <span class="rotulo rotulo--cupula" data-t="home.pastoralEyebrow">Vida parroquial</span>
+      <h2 data-t="home.pastoralTitulo">Un lugar para cada edad</h2>
+      <p class="lead" data-t="home.pastoralTexto">Catequesis, formación, vida comunitaria y servicio a los demás.</p>
+    </div>
+    <ul class="indice">
+      <li><a href="pastoral.html#ninos"><span class="n">I</span><span class="t" data-t="pas.cat.ninos">Niños y preadolescentes</span><span class="flecha" aria-hidden="true"></span></a></li>
+      <li><a href="pastoral.html#jovenes"><span class="n">II</span><span class="t" data-t="pas.cat.jovenes">Jóvenes</span><span class="flecha" aria-hidden="true"></span></a></li>
+      <li><a href="pastoral.html#adultos"><span class="n">III</span><span class="t" data-t="pas.cat.adultos">Adultos</span><span class="flecha" aria-hidden="true"></span></a></li>
+      <li><a href="pastoral.html#servicio"><span class="n">IV</span><span class="t" data-t="pas.cat.servicio">Servicio y caridad</span><span class="flecha" aria-hidden="true"></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="seccion seccion--tinta">
+  <div class="wrap dos-col">
+    <div class="cab-seccion" style="margin-bottom:0">
+      <span class="rotulo" data-t="home.donEyebrow">Colaboración</span>
+      <h2 data-t="home.donTitulo">Ayúdanos a conservar el templo</h2>
+    </div>
+    <div>
+      <p class="lead" data-t="home.donTexto">Tu donativo sostiene la restauración del templo parroquial y la acción pastoral.</p>
+      <a class="btn btn--claro flecha" href="donativos.html" data-t="home.donEnlace">Cómo colaborar</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div class="pie-marca">
+      <img class="escudo" src="imagenes/escudo.webp" alt="" width="130" height="188">
+      <div><b data-t="site.nombre">Parroquia de San Ejemplo</b><span class="rotulo" data-t="site.lema" style="color:#B9AE99">Iglesia parroquial</span></div>
+    </div>
+    <div class="pie-app" id="pie-app" hidden>
+      <div><b data-t="app.titulo">Llévala en el móvil</b><p data-t="app.texto">Instala la web como una app: horarios, lecturas, oficio y rosario a un toque, también sin conexión.</p><p class="pie-ios" id="pie-ios" hidden data-t="app.ios">En iPhone: pulsa Compartir y luego «Añadir a pantalla de inicio».</p></div>
+      <button type="button" class="btn btn--claro" id="btn-instalar" hidden data-t="app.instalar">Instalar la app</button>
+    </div>
+    <div class="pie-rejilla">
+      <div>
+        <h2 data-t="foot.visitanos">Visítanos</h2>
+        <address>Plaza Mayor, 1<br>00000 Villaejemplo<br>Provincia de Ejemplo</address>
+        <p><a class="flecha" href="https://www.google.com/maps/search/?api=1&query=Plaza+Mayor+1+Villaejemplo" target="_blank" rel="noopener" data-t="common.comoLlegar">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 data-t="con.despacho">Despacho parroquial</h2>
+        <address data-bind="despacho">Plaza Mayor, 1 · 00000 Villaejemplo</address>
+        <p><a class="red-texto" data-bind="email" href="mailto:parroquia@ejemplo.org"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.4" y="5.4" width="17.2" height="13.2" rx="2.2"/><path d="m4 7 8 6 8-6"/></svg><span>parroquia@<wbr>ejemplo.org</span></a></p>
+      </div>
+      <div>
+        <h2 data-t="con.redes">Redes y comunidad</h2>
+        <ul class="lista-redes"><li><a class="red-texto" data-bind="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.1" cy="6.9" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></li><li><a class="red-texto" data-bind="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.9"/><path d="M13.3 20.9v-7.3h2.4l.4-2.8h-2.8V9.2c0-.8.3-1.4 1.4-1.4h1.5V5.3c-.3 0-1.1-.1-2.1-.1-2.2 0-3.6 1.3-3.6 3.7v1.9H8v2.8h2.5v7.3" stroke-linejoin="round"/></svg><span>Facebook</span></a></li></ul>
+      </div>
+      <div>
+        <h2 data-t="con.obispado">Obispado de Ejemplo</h2>
+        <p><a href="tel:000000000">000 00 00 00</a></p>
+        <p><a href="mailto:informacion@diocesis-ejemplo.org">informacion@diocesis-ejemplo.org</a></p>
+        <p>Calle del Obispado, 1 · 00000 Ciudad</p>
+        <p><a class="flecha" href="https://www.conferenciaepiscopal.es/" target="_blank" rel="noopener">conferenciaepiscopal.es</a></p>
+      </div>
+    </div>
+    <div class="pie-base">
+      <span data-t="foot.derechos">© Parroquia de San Ejemplo · Villaejemplo</span>
+      <span><a href="politica.html" data-t="foot.privacidad">Política de privacidad y cookies</a> · <span data-t="foot.dioc">Diócesis de Ejemplo</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

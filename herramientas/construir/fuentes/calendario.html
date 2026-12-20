@@ -1,0 +1,13 @@
+<!--
+pagina: calendario
+titulo: Calendario parroquial
+descripcion: El calendario parroquial está ahora en la página de horarios y calendario.
+robots: noindex, follow
+-->
+<section class="cab-pagina">
+  <div class="wrap">
+    <h1 class="titular-pagina">[[cal.titulo]]</h1>
+    <p class="lead"><a href="horarios.html#semana" id="ir-cal">[[cal.movido]]</a></p>
+  </div>
+</section>
+<script>location.replace('horarios.html' + (/^#(semana|mes|ano)$/.test(location.hash) ? location.hash : '#semana'));</script>

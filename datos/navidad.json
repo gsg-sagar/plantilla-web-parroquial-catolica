@@ -1,0 +1,105 @@
+{
+ "titulo": {
+  "es": "Horario especial de Navidad",
+  "va": "Horari especial de Nadal",
+  "en": "Special Christmas schedule"
+ },
+ "hasta": "2027-01-07",
+ "dias": [
+  {
+   "fecha": "2026-12-24",
+   "nombre": {
+    "es": "Nochebuena",
+    "va": "Nit de Nadal",
+    "en": "Christmas Eve"
+   },
+   "misas": [
+    {
+     "hora": "24:00",
+     "texto": {
+      "es": "Misa del Gallo",
+      "va": "Missa del Gall",
+      "en": "Midnight Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "nombre": {
+    "es": "Navidad",
+    "va": "Nadal",
+    "en": "Christmas Day"
+   },
+   "misas": [
+    {
+     "hora": "12:00",
+     "texto": {
+      "es": "Misa de Navidad",
+      "va": "Missa de Nadal",
+      "en": "Christmas Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "nombre": {
+    "es": "Fin de año",
+    "va": "Cap d'any",
+    "en": "New Year's Eve"
+   },
+   "misas": [
+    {
+     "hora": "19:30",
+     "texto": {
+      "es": "Misa de acción de gracias",
+      "va": "Missa d'acció de gràcies",
+      "en": "Thanksgiving Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "nombre": {
+    "es": "Santa María, Madre de Dios",
+    "va": "Santa Maria, Mare de Déu",
+    "en": "Mary, Mother of God"
+   },
+   "misas": [
+    {
+     "hora": "12:00",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-06",
+   "nombre": {
+    "es": "Epifanía del Señor",
+    "va": "Epifania del Senyor",
+    "en": "Epiphany"
+   },
+   "misas": [
+    {
+     "hora": "12:00",
+     "texto": {
+      "es": "Misa",
+      "va": "Missa",
+      "en": "Mass"
+     },
+     "lugar": "iglesia"
+    }
+   ]
+  }
+ ]
+}

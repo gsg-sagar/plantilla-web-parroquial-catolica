@@ -1,0 +1,37 @@
+{
+ "contacto": {
+  "email": "parroquia@ejemplo.org",
+  "telefono": "",
+  "despacho_direccion": "Plaza Mayor, 1 · 00000 Villaejemplo",
+  "despacho_mapa": "https://www.google.com/maps/search/?api=1&query=Plaza+Mayor+1+Villaejemplo"
+ },
+ "redes": {
+  "instagram": "https://www.instagram.com/",
+  "facebook": "https://www.facebook.com/",
+  "whatsapp": ""
+ },
+ "sacerdotes": [
+  {
+   "nombre": "D. Nombre Apellido",
+   "cargo": {
+    "es": "Párroco",
+    "va": "Rector",
+    "en": "Parish priest"
+   },
+   "foto": ""
+  }
+ ],
+ "donativos": {
+  "iban": "ES00 0000 0000 0000 0000 0000"
+ },
+ "obispado": {
+  "telefonos": [
+   "000 00 00 00"
+  ],
+  "correos": [
+   "informacion@diocesis-ejemplo.org"
+  ],
+  "direccion": "Calle del Obispado, 1 · 00000 Ciudad",
+  "web": "https://www.conferenciaepiscopal.es/"
+ }
+}
